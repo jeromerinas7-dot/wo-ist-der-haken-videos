@@ -22,6 +22,7 @@ jobs:
       - name: Offene Aufträge abarbeiten
         run: |
           set -euo pipefail
+          shopt -s nullglob
           for job in jobs/*.json; do
             out=$(jq -r .out "$job")
             [ -f "$out" ] && continue
@@ -43,4 +44,5 @@ jobs:
           git add -A
           git diff --cached --quiet && exit 0
           git commit -m "Fertige Videos mit Stimme"
+          git pull --rebase -q
           git push
