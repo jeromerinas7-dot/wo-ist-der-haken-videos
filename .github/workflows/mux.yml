@@ -1,0 +1,46 @@
+name: Stimme unters Video legen
+
+on:
+  push:
+    paths: ["jobs/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mux
+  cancel-in-progress: false
+
+jobs:
+  mux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg installieren
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq
+      - name: Offene Aufträge abarbeiten
+        run: |
+          set -euo pipefail
+          for job in jobs/*.json; do
+            out=$(jq -r .out "$job")
+            [ -f "$out" ] && continue
+            video=$(jq -r .video "$job"); voice=$(jq -r .voice "$job")
+            start=$(jq -r '.voiceStart // 0' "$job")
+            delay=$(awk "BEGIN{print int($start*1000)}")
+            curl -fsSL "$voice" -o /tmp/voice.mp3
+            # Stimme auf -16 LUFS, verzögert; Effekte und Musik aus dem Video darunter; Ganzes auf -14 LUFS
+            ffmpeg -v error -y -i "$video" -i /tmp/voice.mp3 -filter_complex \
+              "[1:a]loudnorm=I=-16:TP=-2:LRA=11,adelay=${delay}|${delay},aresample=48000[v];[0:a]aresample=48000[fx];[fx][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" \
+              -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "/tmp/out.mp4"
+            mv /tmp/out.mp4 "$out"
+            echo "fertig: $out"
+          done
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Fertige Videos mit Stimme"
+          git push
