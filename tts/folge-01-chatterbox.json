@@ -1,0 +1,20 @@
+{
+ "lines": [
+  "Dieses Reel verspricht: Vier KI-Agenten bauen dir einen YouTube-Kanal, der dich reich macht.",
+  "Klingt gut. Aber wo ist der Haken?",
+  "Haken Nummer eins: Geld von YouTube gibt es erst im Partnerprogramm.",
+  "Ab Februar zweitausendsiebenundzwanzig braucht ein neuer Shorts-Kanal dafür tausend Abos und zwanzig Millionen Aufrufe. In nur neunzig Tagen.",
+  "Haken Nummer zwei: Für Shorts gibt es nur Cent-Beträge.",
+  "Eine Million Aufrufe bringen grob sechzig bis hundertsiebzig Euro.",
+  "Für tausend Euro im Monat brauchst du also rund zehn Millionen Aufrufe. Jeden Monat.",
+  "Haken Nummer drei: Massenware von der Schablone bezahlt YouTube gar nicht.",
+  "Generische, sich wiederholende KI-Videos sind von der Werbung ausgeschlossen.",
+  "Heißt: Die KI spart dir Arbeit. Reich macht sie dich nicht automatisch.",
+  "Haken-Wert: vier von fünf.",
+  "Welches Geld-Versprechen soll ich als Nächstes nachrechnen? Schreib es in die Kommentare."
+ ],
+ "language": "de",
+ "out": "tts/folge-01-chatterbox",
+ "cfg_weight": 0.0,
+ "exaggeration": 0.5
+}
