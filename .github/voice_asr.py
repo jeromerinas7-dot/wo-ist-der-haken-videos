@@ -1,34 +1,30 @@
-"""Aussprache-Kontrolle: hört jede neue Stimme in voice/ mit Whisper ab und schreibt voice/<name>.asr.json.
+"""Aussprache-Kontrolle: hört jede neue Stimme in voice/ Zeile für Zeile mit Whisper ab -> voice/<name>.asr.json.
 
-Darin steht, was Whisper verstanden hat, und welche Wörter vom Skript abweichen. Zahlen schreibt Whisper oft
-als Ziffern; solche Abweichungen sind harmlos. Wichtig sind falsch gesprochene Wörter.
+Jede Zeile wird anhand der ElevenLabs-Zeitpunkte einzeln ausgeschnitten und erkannt (am Stück neigt Whisper dazu,
+Anfänge zu verschlucken und Sätze zu wiederholen). Whisper schreibt Zahlen als Ziffern und verbindet Wörter
+manchmal anders ("Shortskanal"); solche Abweichungen sind harmlos. Wichtig sind falsch gesprochene Wörter.
 """
-import difflib, glob, json, pathlib, re
+import glob, json, pathlib
 
-from faster_whisper import WhisperModel
+from faster_whisper import WhisperModel, decode_audio
 
 todo = [p for p in sorted(glob.glob("voice/*.mp3")) if not pathlib.Path(p).with_suffix(".asr.json").exists()]
 if not todo:
     raise SystemExit(0)
 model = WhisperModel("small", device="cpu", compute_type="int8")
 
-
-def words(t):
-    return [w for w in re.sub(r"[^\wäöüÄÖÜß\s-]", " ", t.lower()).split() if w]
-
-
 for p in todo:
     mp3 = pathlib.Path(p)
     meta = json.load(open(mp3.with_suffix(".json")))
-    segs, _ = model.transcribe(str(mp3), language="de", beam_size=5, initial_prompt=meta["text"][:200])
-    heard = " ".join(s.text.strip() for s in segs)
-    a, b = words(meta["text"]), words(heard)
-    diff = []
-    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-        if op != "equal":
-            diff.append({"skript": " ".join(a[i1:i2]), "gehoert": " ".join(b[j1:j2])})
-    wrong = sum(max(i2 - i1, j2 - j1) for op, i1, i2, j1, j2 in
-                difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes() if op != "equal")
-    json.dump({"gehoert": heard, "abweichungen": diff, "fehlerquote": round(wrong / max(len(a), 1), 3)},
-              open(mp3.with_suffix(".asr.json"), "w"), ensure_ascii=False, indent=1)
-    print(f"{mp3.stem}: Fehlerquote {wrong / max(len(a), 1):.1%}")
+    al = meta["alignment"]
+    st, en = al["character_start_times_seconds"], al["character_end_times_seconds"]
+    audio = decode_audio(str(mp3), sampling_rate=16000)
+    rows = []
+    for line, (o0, o1) in zip(meta["lines"], meta["offsets"]):
+        t0, t1 = st[o0], en[o1 - 1]
+        clip = audio[int(max(0, t0 - 0.1) * 16000): int((t1 + 0.15) * 16000)]
+        segs, _ = model.transcribe(clip, language="de", beam_size=5, condition_on_previous_text=False)
+        rows.append({"von": round(t0, 2), "bis": round(t1, 2), "skript": line,
+                     "gehoert": " ".join(s.text.strip() for s in segs)})
+    json.dump({"zeilen": rows}, open(mp3.with_suffix(".asr.json"), "w"), ensure_ascii=False, indent=1)
+    print(f"{mp3.stem}: {len(rows)} Zeilen abgehört")
