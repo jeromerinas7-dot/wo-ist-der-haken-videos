@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0 L0 0 0 60" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="3"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0" stop-color="#FFD400" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFD400" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+      <stop offset="0.6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.7"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="#0F0F13"/>
+  <rect width="1080" height="1080" fill="url(#grid)"/>
+  <rect width="1080" height="1080" fill="url(#glow)"/>
+  <rect width="1080" height="1080" fill="url(#vig)"/>
+  <!-- Haken als Fragezeichen: Schatten -->
+  <g transform="translate(540 553) scale(1.12) translate(-540 -553)"><g transform="translate(0 22)" stroke="#000" stroke-opacity="0.55" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M372 492 L372 405 A168 168 0 0 1 708 405 C708 530 540 540 540 640 L540 712" stroke-width="80"/>
+    <path d="M372 498 L434 436" stroke-width="64"/>
+    <circle cx="540" cy="818" r="52" stroke-width="40"/>
+  </g>
+  <g stroke="#FFD400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M372 492 L372 405 A168 168 0 0 1 708 405 C708 530 540 540 540 640 L540 712" stroke-width="80"/>
+    <path d="M372 498 L434 436" stroke-width="64"/>
+    <circle cx="540" cy="818" r="52" stroke-width="40"/>
+  </g>
+</g>
+</svg>
