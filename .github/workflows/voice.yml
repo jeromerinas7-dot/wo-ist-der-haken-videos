@@ -1,0 +1,42 @@
+name: Stimme erzeugen (ElevenLabs)
+
+on:
+  push:
+    paths: ["voicejobs/**.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Offene Aufträge sprechen
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python .github/voice_run.py
+      - name: Aussprache prüfen (Whisper)
+        continue-on-error: true
+        run: |
+          ls voice/*.mp3 >/dev/null 2>&1 || exit 0
+          pip install -q faster-whisper
+          python .github/voice_asr.py
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A voice
+          git diff --cached --quiet && exit 0
+          git commit -m "Stimme erzeugt"
+          git pull --rebase -q
+          git push

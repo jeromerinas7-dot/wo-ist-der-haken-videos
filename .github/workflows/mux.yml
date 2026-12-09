@@ -29,7 +29,8 @@ jobs:
             video=$(jq -r .video "$job"); voice=$(jq -r .voice "$job")
             start=$(jq -r '.voiceStart // 0' "$job")
             delay=$(awk "BEGIN{print int($start*1000)}")
-            curl -fsSL "$voice" -o /tmp/voice.mp3
+            # Stimme liegt entweder im Repository (voice/…, ElevenLabs) oder ist ein Link (vidIQ)
+            if [ -f "$voice" ]; then cp "$voice" /tmp/voice.mp3; else curl -fsSL "$voice" -o /tmp/voice.mp3; fi
             # Stimme auf -16 LUFS, verzögert; Effekte und Musik aus dem Video darunter; Ganzes auf -14 LUFS
             ffmpeg -v error -y -i "$video" -i /tmp/voice.mp3 -filter_complex \
               "[1:a]loudnorm=I=-16:TP=-2:LRA=11,adelay=${delay}|${delay},aresample=48000[v];[0:a]aresample=48000[fx];[fx][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]" \
