@@ -1,0 +1,82 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 5.88,
+   "skript": "Dieses Video verspricht: Mein Trading-Bot macht jeden Tag ein Prozent Gewinn. Klingt harmlos?",
+   "gehoert": "Dieses Video verspricht, mein Trading-Bot macht jeden Tag ein Prozent Gewinn. Klingt harmlos?"
+  },
+  {
+   "von": 6.05,
+   "bis": 7.66,
+   "skript": "Aber wo ist der Haken?",
+   "gehoert": "Aber wo ist der Haken?"
+  },
+  {
+   "von": 8.1,
+   "bis": 10.53,
+   "skript": "Haken Nummer eins: die Mathematik.",
+   "gehoert": "Haken Nummer eins, die Mathematik."
+  },
+  {
+   "von": 11.13,
+   "bis": 20.91,
+   "skript": "Ein Prozent am Tag, mit Zinseszins: Aus tausend Euro würden in einem Jahr fast achtunddreißigtausend. Nach zwei Jahren über eins Komma vier Millionen.",
+   "gehoert": "1% am Tag mit Zinseszins. Aus 1000 Euro würden in einem Jahr fast 38.000. Nach zwei Jahren über 1,4 Millionen."
+  },
+  {
+   "von": 21.23,
+   "bis": 28.35,
+   "skript": "Zum Vergleich: Wer den DAX zwanzig Jahre hielt, bekam im Schnitt acht Komma vier Prozent. Pro Jahr!",
+   "gehoert": "Zum Vergleich, wer den DAX 20 Jahre hielt, bekam im Schnitt 8,4 Prozent pro Jahr."
+  },
+  {
+   "von": 28.68,
+   "bis": 31.06,
+   "skript": "Haken Nummer zwei: Trading ist hart.",
+   "gehoert": "Haken Nummer 2. Trading ist hart."
+  },
+  {
+   "von": 31.23,
+   "bis": 37.56,
+   "skript": "Beim CFD-Handel verlieren laut EU-Aufsicht vierundsiebzig bis neunundachtzig Prozent der Privatkonten Geld.",
+   "gehoert": "Beim CFD-Handel verlieren laut EU-Aufsicht 74 bis 89 Prozent der Privatkontengeld."
+  },
+  {
+   "von": 37.88,
+   "bis": 40.06,
+   "skript": "Haken Nummer drei: oft gar kein Bot.",
+   "gehoert": "Haken Nummer drei, oft gar kein BOT."
+  },
+  {
+   "von": 40.88,
+   "bis": 45.99,
+   "skript": "Die Verbraucherzentrale warnt vor Fake-Plattformen mit angeblicher KI. Das Geld ist weg.",
+   "gehoert": "Die Verbraucherzentrale warnt vor Fake-Plattformen mit angeblicher KI. Das Geld ist weg."
+  },
+  {
+   "von": 46.37,
+   "bis": 55.59,
+   "skript": "Ein Bot-System versprach mindestens zehn Prozent im Monat und erbeutete Bitcoin für über eins Komma sieben Milliarden Dollar. Ein Schneeballsystem.",
+   "gehoert": "Ein BOT-System versprach mindestens 10% im Monat und erbeutete Bitcoin für über 1,7 Milliarden Dollar. Ein Schneeballsystem."
+  },
+  {
+   "von": 55.8,
+   "bis": 64.13,
+   "skript": "Heißt: Rendite misst man in Prozent pro Jahr, nicht pro Tag. Wer ein Prozent täglich verspricht, liefert ein Warnsignal.",
+   "gehoert": "heißt, Rendite misst man in Prozent pro Jahr, nicht pro Tag. Wer ein Prozent täglich verspricht, liefert ein Warnsignal."
+  },
+  {
+   "von": 64.57,
+   "bis": 66.55,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 66.87,
+   "bis": 71.28,
+   "skript": "Hat dir schon mal jemand so einen Bot angeboten? Schreib es in die Kommentare.",
+   "gehoert": "Hat dir schon mal jemand so einen Bot angeboten? Schreib es in die Kommentare."
+  }
+ ]
+}
