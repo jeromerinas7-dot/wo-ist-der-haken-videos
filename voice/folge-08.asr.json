@@ -1,0 +1,88 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 6.42,
+   "skript": "Dieses Video verspricht: Wohnung mieten, an Touristen vermieten, Differenz kassieren. Klingt clever?",
+   "gehoert": "Dieses Video verspricht Wohnung-Mieten an Touristen vermieten, Differenz kassieren. Klingt clever?"
+  },
+  {
+   "von": 6.7,
+   "bis": 7.95,
+   "skript": "Aber wo ist der Haken?",
+   "gehoert": "Aber wo ist der Haken?"
+  },
+  {
+   "von": 8.28,
+   "bis": 10.44,
+   "skript": "Haken Nummer eins: der Vermieter.",
+   "gehoert": "Haken Nummer eins, der Vermieter."
+  },
+  {
+   "von": 10.76,
+   "bis": 13.38,
+   "skript": "Ohne seine Erlaubnis kein Untervermieten.",
+   "gehoert": "ohne seine Erlaubnis keinen Untervermieten."
+  },
+  {
+   "von": 13.76,
+   "bis": 25.1,
+   "skript": "Jemand zahlte vierhundertsechzig Euro Miete, seine Untermieter knapp tausend. Bundesgerichtshof: Wer so Gewinn macht, hat kein Recht auf Erlaubnis. Kündigung rechtens.",
+   "gehoert": "Jemand zahlte 460 Euro Miete, seine Untermieter knapp 1000. Bundesgerichtshof, wer so Gewinn macht, hat kein Recht auf Erlaubnis. Kündigung rechtens?"
+  },
+  {
+   "von": 25.31,
+   "bis": 27.53,
+   "skript": "Haken Nummer zwei: die Stadt.",
+   "gehoert": "Haken Nummer zwei, die Stadt."
+  },
+  {
+   "von": 27.97,
+   "bis": 31.44,
+   "skript": "In Berlin braucht eine ganze Ferienwohnung eine Genehmigung.",
+   "gehoert": "In Berlin braucht eine ganze Ferienwohnung eine Genehmigung."
+  },
+  {
+   "von": 31.88,
+   "bis": 36.11,
+   "skript": "Sonst drohen tausendfünfhundert bis zweitausendfünfhundert Euro Bußgeld pro Monat.",
+   "gehoert": "Sonst drohen 1.500 bis 2.500 Euro Bußgeld pro Monat."
+  },
+  {
+   "von": 36.49,
+   "bis": 38.66,
+   "skript": "Haken Nummer drei: die Rechnung.",
+   "gehoert": "Haken Nummer 3. Die Rechnung."
+  },
+  {
+   "von": 39.61,
+   "bis": 47.3,
+   "skript": "Airbnb behält meist fünfzehn Komma fünf Prozent. Vom Berliner Schnitt pro Nacht, hundertdreiunddreißig Euro, bleiben hundertzwölf.",
+   "gehoert": "Airbnb behält meist 15,5 Prozent. Vom Berliner Schnitt pro Nacht, 133 Euro, bleiben 112."
+  },
+  {
+   "von": 47.58,
+   "bis": 57.19,
+   "skript": "Fünfzig Quadratmeter kosten im Mittel knapp achthundert Euro kalt, also rund sieben Nächte. Ein Monat Bußgeld frisst dreizehn bis zweiundzwanzig.",
+   "gehoert": "50 Quadratmeter kosten im Mittel knapp 800 Euro kalt, also rund sieben Nächte. Ein Monat Bußgeld frisst 13 bis 22."
+  },
+  {
+   "von": 57.21,
+   "bis": 64.9,
+   "skript": "Heißt: Rechnerisch lockt das. Ohne Erlaubnis und Genehmigung riskierst du Wohnung und Bußgeld. Plus Nebenkosten.",
+   "gehoert": "heißt rechnerisch lockt das. Ohne Erlaubnis und Genehmigung riskierst du Wohnung und Bußgeld plus Nebenkosten."
+  },
+  {
+   "von": 65.02,
+   "bis": 66.75,
+   "skript": "Haken-Wert: vier von fünf.",
+   "gehoert": "Hakenwert 4 von 5."
+  },
+  {
+   "von": 67.19,
+   "bis": 70.4,
+   "skript": "Würdest du an Touristen vermieten? Ab in die Kommentare.",
+   "gehoert": "Würdest du an Touristen vermieten? Ab in die Kommentare."
+  }
+ ]
+}
