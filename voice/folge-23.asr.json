@@ -1,0 +1,82 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 2.11,
+   "skript": "Dreitausendfünfhundert Dollar weg.",
+   "gehoert": "3.500 Dollar weg."
+  },
+  {
+   "von": 2.32,
+   "bis": 5.71,
+   "skript": "Auto bekleben lassen und bis zu dreihundert Euro im Monat kassieren!",
+   "gehoert": "Auto bekleben lassen und bis zu 300 Euro im Monat kassieren."
+  },
+  {
+   "von": 5.79,
+   "bis": 6.91,
+   "skript": "Aber wo ist der Haken?",
+   "gehoert": "Aber wo ist der Haken?"
+  },
+  {
+   "von": 7.06,
+   "bis": 8.67,
+   "skript": "Haken eins: der Schäck.",
+   "gehoert": "Haken 1, der Schick."
+  },
+  {
+   "von": 9.0,
+   "bis": 15.45,
+   "skript": "Du bekommst einen Schäck und bezahlst davon den Folierer. Ein Opfer in den USA überwies so dreitausendfünfhundert Dollar.",
+   "gehoert": "Du bekommst einen Check und bezahlst davon den Folierer. Ein Opfer in den USA überwies so 3.500 Dollar."
+  },
+  {
+   "von": 15.78,
+   "bis": 20.32,
+   "skript": "Gekommen ist niemand. Gefälschte Schäcks merkt die Bank teils erst nach Wochen.",
+   "gehoert": "Gekommen ist niemand. Gefälschte Schicks merkt die Bank teils erst nach Wochen."
+  },
+  {
+   "von": 20.7,
+   "bis": 23.2,
+   "skript": "Haken zwei: die echten Angebote.",
+   "gehoert": "Haken 2. Die echten Angebote."
+  },
+  {
+   "von": 23.71,
+   "bis": 28.57,
+   "skript": "Üblich sind zwanzig bis dreihundert Euro im Monat. Und nur wenige Firmen buchen das noch.",
+   "gehoert": "Üblich sind 20 bis 300 Euro im Monat und nur wenige Firmen buchen das noch."
+  },
+  {
+   "von": 28.62,
+   "bis": 30.0,
+   "skript": "Haken drei: dein Lack.",
+   "gehoert": "Haken 3, dein Lack."
+  },
+  {
+   "von": 30.6,
+   "bis": 37.14,
+   "skript": "Beim Leasingauto muss die Folie rückstandslos ab. Schon kleine Lackschäden können bei der Rückgabe Ärger machen.",
+   "gehoert": "Beim Leasingauto muss die Folie rückstandslos ab. Schon kleine Lackschäden können bei der Rückgabe ärger machen."
+  },
+  {
+   "von": 37.31,
+   "bis": 42.93,
+   "skript": "Heißt: Mit Glück gibt's Taschengeld. Wer dir Geld zum Weiterleiten schickt, zockt dich ab.",
+   "gehoert": "heißt, mit Glück gibts Taschengeld. Wer dir Geld zum Weiterleiten schickt, zog dich ab."
+  },
+  {
+   "von": 43.18,
+   "bis": 44.77,
+   "skript": "Haken-Wert: vier von fünf.",
+   "gehoert": "Hakenwert 4 von 5?"
+  },
+  {
+   "von": 45.01,
+   "bis": 47.79,
+   "skript": "Würdest du dein Auto bekleben lassen? Ja oder nein?",
+   "gehoert": "Würdest du dein Auto bekleben lassen? Ja oder nein?"
+  }
+ ]
+}
