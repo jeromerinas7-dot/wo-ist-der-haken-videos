@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.05,
+   "skript": "Max hat eine Bank-App getestet. Jetzt steht die Polizei vor der Tür.",
+   "gehoert": "Max hat eine Bank-App getestet. Jetzt steht die Polizei vor der Tür."
+  },
+  {
+   "von": 4.33,
+   "bis": 11.03,
+   "skript": "Es fing harmlos an, mit einem Nebenjob am Handy: Bank-App testen, sechzig Euro, höchstens dreißig Minuten.",
+   "gehoert": "Es fing harmlos an mit einem Nebenjob am Handy. Bank App testen, 60 Euro, höchstens 30 Minuten."
+  },
+  {
+   "von": 11.54,
+   "bis": 18.15,
+   "skript": "Max hält seinen Ausweis in die Kamera und eröffnet ein Konto. Nur zum Test, heißt es, danach wird es gelöscht.",
+   "gehoert": "Max hält seinen Ausweis in die Kamera und eröffnet ein Konto. Nur zum Test heißt es, danach wird es gelöscht."
+  },
+  {
+   "von": 18.36,
+   "bis": 23.63,
+   "skript": "Wo ist der Haken? Gelöscht wird gar nichts. Das Konto ist echt, und es läuft auf Max.",
+   "gehoert": "Wo ist der Haken? Gelöscht wird gar nichts. Das Konto ist echt und es läuft auf Max."
+  },
+  {
+   "von": 24.14,
+   "bis": 29.62,
+   "skript": "Jetzt benutzen es Betrüger, zum Beispiel für einen Fake-Shop: Die Leute bezahlen, die Ware kommt nie.",
+   "gehoert": "Jetzt benutzen es Betrüger, zum Beispiel für einen Fake-Shop. Die Leute bezahlen, die Ware kommt nie."
+  },
+  {
+   "von": 30.0,
+   "bis": 33.56,
+   "skript": "Ermittelt die Polizei, führt die Spur zu Max. Nicht zu den Tätern.",
+   "gehoert": "Ermittelt die Polizei führt die Spur zu Max, nicht zu den Tätern."
+  },
+  {
+   "von": 33.81,
+   "bis": 38.33,
+   "skript": "Opfer wollen ihr Geld von ihm zurück. Sogar Ermittlungen wegen Geldwäsche sind möglich.",
+   "gehoert": "Opfer wollen ihr Geld von ihm zurück. Sogar Ermittlungen wegen Geldwäsche sind möglich."
+  },
+  {
+   "von": 38.93,
+   "bis": 50.41,
+   "skript": "Max ist erfunden, die Masche nicht: Ein Prüfdienst erkannte in rund sechs Monaten über zweitausendeinhundert Betrugsversuche per Video. Mehr als jeder vierte lief über einen falschen Job.",
+   "gehoert": "Max ist erfunden, die Masche nicht, ein Prüfdienst erkannte in rund 6 Monaten über 2100 Betrugsversuche per Video. Mehr als jeder vierte lief über einen falschen Job."
+  },
+  {
+   "von": 50.85,
+   "bis": 58.58,
+   "skript": "Also: Eröffne nie ein Konto, nur um es für einen Job zu testen. Schon passiert? Sofort Bank und Polizei einschalten.",
+   "gehoert": "Also, eröffne nie ein Konto, nur um es für einen Job zu testen. Schon passiert? Sofort Bank und Polizei einschalten."
+  },
+  {
+   "von": 58.65,
+   "bis": 60.8,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 61.24,
+   "bis": 63.16,
+   "skript": "Hättest du's gemerkt? Ja oder nein?",
+   "gehoert": "Hättest du's gemerkt? Ja oder nein?"
+  }
+ ]
+}
