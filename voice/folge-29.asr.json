@@ -1,0 +1,64 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.16,
+   "skript": "Laut Trading-Konto ist Max jetzt reich. Abheben kann er keinen Cent.",
+   "gehoert": "Laut Tradingkonto ist Max jetzt reich, abheben kann er keinen Cent."
+  },
+  {
+   "von": 4.6,
+   "bis": 9.07,
+   "skript": "Es begann mit Werbung: Ein Promi lobt eine KI, die für dich handelt.",
+   "gehoert": "Es begann mit Werbung. Ein Promi lobt eine KI, die für dich handelt."
+  },
+  {
+   "von": 9.39,
+   "bis": 14.98,
+   "skript": "Max zahlt zweihundertfünfzig Euro ein. Ein Berater ruft an und spielt ein Programm auf seinen Computer.",
+   "gehoert": "Max zahlt 250 Euro ein. Ein Berater ruft an und spielt ein Programm auf seinen Computer."
+  },
+  {
+   "von": 15.3,
+   "bis": 17.1,
+   "skript": "Sein Guthaben steigt und steigt.",
+   "gehoert": "Sein Guthaben steigt und steigt."
+  },
+  {
+   "von": 17.54,
+   "bis": 22.82,
+   "skript": "Wo ist der Haken? Gehandelt wird nie. Die Gewinne sind erfunden, das Video gefälscht.",
+   "gehoert": "Wo ist der Haken? Gehandelt wird nie. Die Gewinne sind erfunden, das Video gefälscht."
+  },
+  {
+   "von": 23.1,
+   "bis": 28.05,
+   "skript": "Will Max abheben, soll er erst Gebühren und Steuern zahlen. Dann ist der Berater weg.",
+   "gehoert": "Will Max abheben soll er erst Gebühren und Steuern zahlen, dann ist der Berater weg."
+  },
+  {
+   "von": 28.49,
+   "bis": 37.73,
+   "skript": "Max ist erfunden, die Masche nicht: Allein in Rheinland-Pfalz zählte die Polizei zweitausendfünfundzwanzig rund siebenundsiebzig Millionen Euro Schaden durch Anlagebetrug.",
+   "gehoert": "Max ist erfunden? Die Masche nicht? Allein in Rheinland-Pfalz zählte die Polizei 2025 rund 77 Millionen Euro Schaden durch Anlagebetrug."
+  },
+  {
+   "von": 37.91,
+   "bis": 43.32,
+   "skript": "Also: Prüf jede Plattform bei der BaFin. Und lass nie Fremde auf deinen Computer.",
+   "gehoert": "Also prüf jede Plattform bei der Buffin und lass nie Fremde auf deinen Computer."
+  },
+  {
+   "von": 43.41,
+   "bis": 45.31,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 45.59,
+   "bis": 48.44,
+   "skript": "Hättest du der Werbung geglaubt? Ja oder nein?",
+   "gehoert": "Hättest du der Werbung geglaubt? Ja oder nein?"
+  }
+ ]
+}
