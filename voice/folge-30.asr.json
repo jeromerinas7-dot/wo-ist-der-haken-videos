@@ -1,0 +1,64 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.45,
+   "skript": "Max hat nur Pakete weitergeschickt. Jetzt kommen Rechnungen für Handys, die er nie bestellt hat.",
+   "gehoert": "Max hat nur Pakete weiter geschickt. Jetzt kommen Rechnungen für Handy, die er nie bestellt hat."
+  },
+  {
+   "von": 4.89,
+   "bis": 12.74,
+   "skript": "Es fing an mit einem Nebenjob von zu Hause: Pakete annehmen, fotografieren, weiterschicken. Bis zu fünfundzwanzig Euro pro Paket.",
+   "gehoert": "Es fing an mit einem Nebenjob von zu Hause. Pakete annehmen, fotografieren, weiter schicken. Bis zu 25 Euro pro Paket."
+  },
+  {
+   "von": 13.69,
+   "bis": 18.45,
+   "skript": "Für den Arbeitsvertrag schickt Max seine Kontodaten und eine Kopie seines Ausweises.",
+   "gehoert": "Für den Arbeitsvertrag schickt Max seine Kontodaten und eine Kopie seines Ausweises."
+  },
+  {
+   "von": 18.77,
+   "bis": 27.63,
+   "skript": "Dann klingelt es ständig: Handys, Kameras, Kleidung. Max druckt neue Etiketten aus und schickt alles ins Ausland.",
+   "gehoert": "Dann klingelt es ständig. Handys, Kameras, Kleidung. Max druckt neue Etiketten aus und schickt alles ins Ausland."
+  },
+  {
+   "von": 27.88,
+   "bis": 34.53,
+   "skript": "Wo ist der Haken? Bestellt wurde alles auf den Namen von Max. Bezahlt mit gestohlenen Kreditkartendaten.",
+   "gehoert": "Wo ist der Haken? Bestellt wurde alles auf den Namen von Max, bezahlt mit gestohlenen Kreditkartendaten."
+  },
+  {
+   "von": 34.85,
+   "bis": 45.27,
+   "skript": "Platzen die Zahlungen, fordern die Firmen das Geld von Max. Auf dem Papier ist er der Besteller. Den Lohn sieht er nie. Dazu droht ein Strafverfahren wegen Geldwäsche.",
+   "gehoert": "platzen die Zahlungen, fordern die Firmen das Geld von Max. Auf dem Papier ist er der Besteller. Den Lohn sieht er nie. Dazu droht ein Strafverfahren wegen Geldwäsche."
+  },
+  {
+   "von": 45.71,
+   "bis": 55.36,
+   "skript": "Max ist erfunden, die Masche nicht: In Mannheim nahm eine Studentin in einem Monat fast dreißig Pakete an. Die Firmen machten neuntausend Euro Schaden geltend.",
+   "gehoert": "Max ist erfunden, die Masche nicht. In Mannheim nahm eine Studentin in einem Monat fast 30 Pakete an. Die Firmen machten 9.000 Euro schadengeldend."
+  },
+  {
+   "von": 55.51,
+   "bis": 61.48,
+   "skript": "Also: Schick nie Pakete für Fremde weiter. Schon passiert? Sofort aufhören und zur Polizei.",
+   "gehoert": "Also, schick Nie-Pakete für Fremde weiter. Schon passiert? Sofort aufhören und zur Polizei."
+  },
+  {
+   "von": 61.57,
+   "bis": 63.31,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 63.75,
+   "bis": 66.64,
+   "skript": "Hättest du den Nebenjob angenommen? Ja oder nein?",
+   "gehoert": "Hättest du den Nebenjob angenommen? Ja oder nein?"
+  }
+ ]
+}
