@@ -1,0 +1,58 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.84,
+   "skript": "Max hat sein Weihnachtsgeschenk auf Vinted verkauft. Jetzt sind Geld und Pulli weg.",
+   "gehoert": "Max hat sein Weihnachtsgeschenk auf Winted verkauft. Jetzt sind Geld und Pulli weg."
+  },
+  {
+   "von": 5.22,
+   "bis": 7.99,
+   "skript": "Max packt den neuen Pulli ordentlich ein und verschickt ihn.",
+   "gehoert": "Max packt den neuen Pulli ordentlich ein und verschickt ihn."
+  },
+  {
+   "von": 8.2,
+   "bis": 12.64,
+   "skript": "Dann meldet sich der Käufer: Der Pulli hat ein Loch. Mit Beweisfoto.",
+   "gehoert": "Dann meldet sich der Käufer, der Pulli hat ein Loch mit Beweisfoto."
+  },
+  {
+   "von": 12.92,
+   "bis": 17.51,
+   "skript": "Wo ist der Haken? Das Loch gibt es nicht. Der Käufer hat es mit KI ins Foto gemalt.",
+   "gehoert": "Wo ist der Haken? Das Loch gibt es nicht. Der Käufer hat es mit KI ins Foto gemalt."
+  },
+  {
+   "von": 17.68,
+   "bis": 22.99,
+   "skript": "Er will sein Geld zurück und den Pulli behalten. Max kann nicht beweisen, dass der Pulli heil war.",
+   "gehoert": "Er will sein Geld zurück und den Pulli behalten. Max kann nicht beweisen, dass der Pulli heil war."
+  },
+  {
+   "von": 23.27,
+   "bis": 36.57,
+   "skript": "Max ist erfunden. Die Masche nicht. Die Verbraucherzentrale Schleswig-Holstein warnt aktuell davor. KI-Fälschungen nehmen zu: Laut Digitalverband Bitkom wurde in zwölf Monaten jeder elfte Internetnutzer damit getäuscht.",
+   "gehoert": "Max ist erfunden, die Masche nicht. Die Verbraucherzentrale Schleswig-Holstein warnt aktuell davor, KI-Fälschungen nehmen zu. Laut Digitalverband BITCOM wurde in 12 Monaten jeder elfte Internetnutzer damit getäuscht."
+  },
+  {
+   "von": 37.08,
+   "bis": 41.34,
+   "skript": "Film dich beim Einpacken. Melde verdächtige Reklamationen sofort bei Vinted.",
+   "gehoert": "Film dich beim Einpacken. Melde verdächtige Reklamationen sofort bei Winted."
+  },
+  {
+   "von": 41.67,
+   "bis": 43.36,
+   "skript": "Haken-Wert: drei von fünf.",
+   "gehoert": "Hakenwert 3 von 5."
+  },
+  {
+   "von": 43.61,
+   "bis": 46.16,
+   "skript": "Hättest du das Foto erkannt? Ja oder nein?",
+   "gehoert": "Hättest du das Foto erkannt? Ja oder nein?"
+  }
+ ]
+}
