@@ -1,0 +1,19 @@
+{
+ "name": "folge-32",
+ "voice_id": "aTTiK3YzK3dXETpuDE2h",
+ "voice_name": "Ben",
+ "model_id": "eleven_multilingual_v2",
+ "lines": [
+  "Max hat am Telefon eine Abbuchung gestoppt. Jetzt ist sein Konto leer.",
+  "Es fing mit einem Anruf an. Auf dem Display: die Nummer seiner Bank.",
+  "Eine freundliche Stimme: Auf Ihrem Konto laufen verdächtige Überweisungen. Bestätigen Sie in der App, dann stoppen wir sie.",
+  "Max will sein Geld retten und tippt auf Freigeben. Einmal. Zweimal. Dreimal.",
+  "Wo ist der Haken? Die Nummer war gefälscht. Und eine Freigabe storniert nichts. Jedes Mal hat Max eine echte Überweisung an die Betrüger freigegeben.",
+  "Das Geld liegt jetzt bei den Betrügern. Ob Max es wiedersieht, ist offen.",
+  "Max ist erfunden, die Masche nicht: Im November fielen in Rostock und Sanitz zwei Frauen darauf herein. Einundneunzigtausend Euro flossen ab. Weil sie es schnell meldeten, sicherten die Banken das Geld.",
+  "Zu Weihnachten warnen Experten: Betrüger planen wohl eine Welle solcher Anrufe.",
+  "Also: Will jemand am Telefon eine Freigabe, leg auf und ruf selbst bei deiner Bank an, mit der Nummer auf deiner Karte.",
+  "Haken-Wert: fünf von fünf.",
+  "Hättest du in der App bestätigt? Ja oder nein?"
+ ]
+}
