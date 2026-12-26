@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.16,
+   "skript": "Max hat am Telefon eine Abbuchung gestoppt. Jetzt ist sein Konto leer.",
+   "gehoert": "Max hat am Telefon eine Abbuchung gestoppt. Jetzt ist sein Konto leer."
+  },
+  {
+   "von": 4.54,
+   "bis": 8.75,
+   "skript": "Es fing mit einem Anruf an. Auf dem Display: die Nummer seiner Bank.",
+   "gehoert": "Es fing mit einem Anruf an, auf dem Display die Nummer seiner Bank."
+  },
+  {
+   "von": 9.08,
+   "bis": 15.6,
+   "skript": "Eine freundliche Stimme: Auf Ihrem Konto laufen verdächtige Überweisungen. Bestätigen Sie in der App, dann stoppen wir sie.",
+   "gehoert": "Eine freundliche Stimme. Auf Ihrem Konto laufen verdächtige Überweisungen. Bestätigen Sie in der App, dann stoppen wir Sie."
+  },
+  {
+   "von": 16.05,
+   "bis": 21.45,
+   "skript": "Max will sein Geld retten und tippt auf Freigeben. Einmal. Zweimal. Dreimal.",
+   "gehoert": "Max will sein Geld retten und tippt auf freigeben. Einmal, zweimal, dreimal."
+  },
+  {
+   "von": 21.57,
+   "bis": 30.95,
+   "skript": "Wo ist der Haken? Die Nummer war gefälscht. Und eine Freigabe storniert nichts. Jedes Mal hat Max eine echte Überweisung an die Betrüger freigegeben.",
+   "gehoert": "Wo ist der Haken? Die Nummer war gefälscht. Und eine Freigabe stonniert nichts. Jedes Mal hat Max eine echte Überweisung an die Betrüger freigegeben."
+  },
+  {
+   "von": 31.23,
+   "bis": 36.13,
+   "skript": "Das Geld liegt jetzt bei den Betrügern. Ob Max es wiedersieht, ist offen.",
+   "gehoert": "Das Geld liegt jetzt bei den Betrügern. Ob Max es wieder sieht, ist offen."
+  },
+  {
+   "von": 36.51,
+   "bis": 48.13,
+   "skript": "Max ist erfunden, die Masche nicht: Im November fielen in Rostock und Sanitz zwei Frauen darauf herein. Einundneunzigtausend Euro flossen ab. Weil sie es schnell meldeten, sicherten die Banken das Geld.",
+   "gehoert": "Max ist erfunden, die Masche nicht. Im November fielen in Rostock und Sannitz zwei Frauen darauf herein. 91.000 Euro flossen ab. Weil sie es schnell meldeten, sicherten die Banken das Geld."
+  },
+  {
+   "von": 48.74,
+   "bis": 53.5,
+   "skript": "Zu Weihnachten warnen Experten: Betrüger planen wohl eine Welle solcher Anrufe.",
+   "gehoert": "Zu Weihnachten warnen Experten, Betrüger planen wohl eine Welle solcher Anrufe."
+  },
+  {
+   "von": 53.52,
+   "bis": 60.19,
+   "skript": "Also: Will jemand am Telefon eine Freigabe, leg auf und ruf selbst bei deiner Bank an, mit der Nummer auf deiner Karte.",
+   "gehoert": "Also, will jemand am Telefon eine Freigabe, leg auf und ruf selbst bei deiner Bank an mit der Nummer auf deiner Karte."
+  },
+  {
+   "von": 60.63,
+   "bis": 62.74,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 63.18,
+   "bis": 66.59,
+   "skript": "Hättest du in der App bestätigt? Ja oder nein?",
+   "gehoert": "Hättest du in der App bestätigt? Ja oder nein?"
+  }
+ ]
+}
