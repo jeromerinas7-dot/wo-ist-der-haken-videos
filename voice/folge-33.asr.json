@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.03,
+   "skript": "Max' WhatsApp bittet gerade seine Oma um Geld. Max ahnt nichts davon.",
+   "gehoert": "Max WhatsApp bittet gerade seine Oma um Geld. Max ahnt nichts davon."
+  },
+  {
+   "von": 4.27,
+   "bis": 9.82,
+   "skript": "Es fing mit einer Nachricht vom Kumpel an: Stimmst du kurz für Mia ab? Sie kann Tanzstunden gewinnen.",
+   "gehoert": "Es fing mit einer Nachricht vom Kumpel an. Stimmst du kurz für Mia ab? Sie kann Tanzstunden gewinnen."
+  },
+  {
+   "von": 9.97,
+   "bis": 16.08,
+   "skript": "Der Link führt zu einer Abstimmungsseite. Max soll seine Handynummer eingeben, dann einen achtstelligen Code.",
+   "gehoert": "Der Link führt zu einer Abstimmungsseite. Max soll seine Handynummer eingeben, dann einen achtstelligen Code."
+  },
+  {
+   "von": 16.41,
+   "bis": 21.43,
+   "skript": "Max tippt alles ein. Abgestimmt, denkt er. Sein WhatsApp läuft normal weiter.",
+   "gehoert": "Max tippt alles ein. Abgestimmt, denkt er, sein WhatsApp läuft normal weiter."
+  },
+  {
+   "von": 21.52,
+   "bis": 30.37,
+   "skript": "Wo ist der Haken? Mit dem Code hat Max ein fremdes Gerät mit seinem WhatsApp verknüpft. Die Betrüger lesen jetzt mit und schreiben in seinem Namen.",
+   "gehoert": "Wo ist der Haken? Mit dem Code hat Max ein fremdes Gerät mit seinem WhatsApp verknüpft. Die Betrüger lesen jetzt mit und schreiben in seinem Namen."
+  },
+  {
+   "von": 30.7,
+   "bis": 36.29,
+   "skript": "Seine Freunde bekommen denselben Link. Und Oma eine Nachricht: Notfall, bitte schnell Geld überweisen.",
+   "gehoert": "Seine Freunde bekommen denselben Link. Und Oma eine Nachricht. Notfall, bitte schnell Geld überweisen."
+  },
+  {
+   "von": 36.41,
+   "bis": 46.92,
+   "skript": "Max ist erfunden, die Masche nicht: In Rotenburg bat das gekaperte Konto einer jungen Frau ihre Kontakte um tausenddreihundertneunundsechzig Euro. Bisher zahlte niemand.",
+   "gehoert": "Max ist erfunden, die Masche nicht. In Rotenburg bat das gekaperte Konto einer jungen Frau ihre Kontakte um 1369 Euro. Bisher zahlte niemand."
+  },
+  {
+   "von": 47.43,
+   "bis": 50.5,
+   "skript": "Im Dezember warnte die Polizei in Mainz davor.",
+   "gehoert": "Im Dezember warnte die Polizei in Mainz davor."
+  },
+  {
+   "von": 50.71,
+   "bis": 60.35,
+   "skript": "Schau in WhatsApp unter Verknüpfte Geräte. Fremdes Gerät? Tipp drauf, dann auf Abmelden. Und gib nie einen Code ein, den eine fremde Seite verlangt.",
+   "gehoert": "Schau in WhatsApp unter verknüpfte Geräte, Fremdesgerät, Tipp drauf, dann auf Abmelden. Und gib nie einen Code ein, den eine fremde Seite verlangt."
+  },
+  {
+   "von": 60.37,
+   "bis": 62.25,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 62.86,
+   "bis": 65.39,
+   "skript": "Hättest du für Mia abgestimmt? Ja oder nein?",
+   "gehoert": "Hättest du für Mia abgestimmt? Ja oder nein?"
+  }
+ ]
+}
