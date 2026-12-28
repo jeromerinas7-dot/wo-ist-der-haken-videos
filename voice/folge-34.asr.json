@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 7.09,
+   "skript": "Max hat gerade selbst Geld an Betrüger überwiesen. Angefangen hat es mit einer Mail, angeblich vom Finanzamt.",
+   "gehoert": "Max hat gerade selbst Geld an Betrüger überwiesen. Angefangen hat es mit einer Mail, angeblich vom Finanzamt."
+  },
+  {
+   "von": 7.61,
+   "bis": 15.32,
+   "skript": "Steuerguthaben: Vierhundertvierundsiebzig Euro für Max! Dafür soll er per Link seine Bankverbindung aktualisieren.",
+   "gehoert": "Steuerguthaben 474 Euro für Max. Dafür soll er per Link seine Bankverbindung aktualisieren."
+  },
+  {
+   "von": 15.77,
+   "bis": 21.52,
+   "skript": "Max klickt und tippt alles ein: Name, Geburtsdatum, Handynummer, Bankverbindung.",
+   "gehoert": "Max klickt und tippt alles ein. Name, Geburtsdatum, Handynummer, Bankverbindung."
+  },
+  {
+   "von": 22.04,
+   "bis": 28.83,
+   "skript": "Wenige Tage später ruft angeblich seine Bank an, Name und echte Nummer im Display. Der Mann kennt Max' Daten.",
+   "gehoert": "Wenige Tage später ruft angeblich seine Bank an. Name und echte Nummer im Display. Der Mann kennt Max-Daten."
+  },
+  {
+   "von": 29.11,
+   "bis": 35.86,
+   "skript": "Nur eine Testüberweisung, sagt er, die wird sowieso abgelehnt. Bitte kurz bestätigen. Max gibt frei.",
+   "gehoert": "Nur eine Testüberweisung, sagt er. Die wird sowieso abgelehnt. Bitte kurz bestätigen. Max gibt frei."
+  },
+  {
+   "von": 36.3,
+   "bis": 44.79,
+   "skript": "Wo ist der Haken? Die Mail kam nie vom Finanzamt. Max hat seine Daten den Betrügern geschickt. Die Nummer ist gefälscht, die Überweisung echt.",
+   "gehoert": "Wo ist der Haken? Die Mail kam nie vom Finanzamt. Max hat seine Daten den Betrügern geschickt. Die Nummer ist gefälscht, die Überweisung echt."
+  },
+  {
+   "von": 45.12,
+   "bis": 49.48,
+   "skript": "Weil Max selbst freigegeben hat, kann die Bank das Geld in der Regel nicht zurückholen.",
+   "gehoert": "Weil Max selbst freigegeben hat, kann die Bank das Geld in der Regel nicht zurückholen."
+  },
+  {
+   "von": 49.92,
+   "bis": 58.65,
+   "skript": "Max ist erfunden, die Masche nicht: Am achtzehnten Dezember warnte die Polizei Karlsruhe davor. Schaden: oft mehrere tausend Euro.",
+   "gehoert": "Max ist erfunden? Die Masche nicht. Am 18. Dezember warnte die Polizei Karlsruhe davor. Schaden. Oft mehrere Tausend Euro."
+  },
+  {
+   "von": 58.8,
+   "bis": 65.43,
+   "skript": "Steuerportal und Banking nie über einen Link öffnen. Und wenn die Bank anruft: auflegen, selbst zurückrufen.",
+   "gehoert": "Steuerportal und Banking nie über einen Link öffnen. Und wenn die Bank anruft, auflegen, selbst zurückrufen."
+  },
+  {
+   "von": 65.58,
+   "bis": 67.31,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 67.92,
+   "bis": 70.22,
+   "skript": "Hättest du geklickt? Ja oder nein?",
+   "gehoert": "Hättest du geklickt? Ja oder nein?"
+  }
+ ]
+}
