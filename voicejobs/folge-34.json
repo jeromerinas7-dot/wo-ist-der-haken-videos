@@ -1,0 +1,19 @@
+{
+ "name": "folge-34",
+ "voice_id": "aTTiK3YzK3dXETpuDE2h",
+ "voice_name": "Ben",
+ "model_id": "eleven_multilingual_v2",
+ "lines": [
+  "Max hat gerade selbst Geld an Betrüger überwiesen. Angefangen hat es mit einer Mail, angeblich vom Finanzamt.",
+  "Steuerguthaben: Vierhundertvierundsiebzig Euro für Max! Dafür soll er per Link seine Bankverbindung aktualisieren.",
+  "Max klickt und tippt alles ein: Name, Geburtsdatum, Handynummer, Bankverbindung.",
+  "Wenige Tage später ruft angeblich seine Bank an, Name und echte Nummer im Display. Der Mann kennt Max' Daten.",
+  "Nur eine Testüberweisung, sagt er, die wird sowieso abgelehnt. Bitte kurz bestätigen. Max gibt frei.",
+  "Wo ist der Haken? Die Mail kam nie vom Finanzamt. Max hat seine Daten den Betrügern geschickt. Die Nummer ist gefälscht, die Überweisung echt.",
+  "Weil Max selbst freigegeben hat, kann die Bank das Geld in der Regel nicht zurückholen.",
+  "Max ist erfunden, die Masche nicht: Am achtzehnten Dezember warnte die Polizei Karlsruhe davor. Schaden: oft mehrere tausend Euro.",
+  "Steuerportal und Banking nie über einen Link öffnen. Und wenn die Bank anruft: auflegen, selbst zurückrufen.",
+  "Haken-Wert: fünf von fünf.",
+  "Hättest du geklickt? Ja oder nein?"
+ ]
+}
