@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 5.2,
+   "skript": "Max hat gerade einen Kochtopf voller Bargeld an der Haustür abgegeben. An die Polizei, glaubt er.",
+   "gehoert": "Max hat gerade einen Kochtopf voller Bargeld an der Haustür abgegeben. An die Polizei, glaubt er."
+  },
+  {
+   "von": 5.71,
+   "bis": 10.45,
+   "skript": "Angefangen hat es mit einem Anruf am Abend. Der Mann sagt, er sei Polizist.",
+   "gehoert": "Angefangen hat es mit einem Anruf am Abend. Der Mann sagt er sei Polizist."
+  },
+  {
+   "von": 10.73,
+   "bis": 18.6,
+   "skript": "Eine bewaffnete Bande sei gefasst, mit Geräten, die Bargeld orten: über den Silberstreifen der Scheine. Dazu Drohnen über den Grundstücken.",
+   "gehoert": "Eine bewaffnete Bande sei gefasst, mit Geräten, die Bargeldorten, über den Silberstreifen der Scheine, dazu Drohnen über den Grundstücken."
+  },
+  {
+   "von": 19.2,
+   "bis": 24.86,
+   "skript": "Max soll sein Geld in einen Kochtopf legen, das verhindere die Ortung. Die Polizei hole es dann ab, zur Sicherheit.",
+   "gehoert": "Max soll sein Geld in einen Kochtopf legen. Das verhindere die Ordnung. Die Polizei hole es dann ab zur Sicherheit."
+  },
+  {
+   "von": 25.14,
+   "bis": 31.46,
+   "skript": "Stundenlang bleibt der Mann dran. Nachts klingelt ein Kollege, mit Codewort. Max gibt ihm den Topf.",
+   "gehoert": "Stundenlang bleibt der Mann dran. Nachts klingelt ein Kollege mit Codeword. Max gibt ihm den Topf."
+  },
+  {
+   "von": 31.85,
+   "bis": 39.44,
+   "skript": "Wo ist der Haken? Am Telefon war nie die Polizei. Bande und Ortung sind erfunden, und der Kollege ist ein Betrüger.",
+   "gehoert": "Wo ist der Haken? Am Telefon war nie die Polizei. Bande und Ortung sind erfunden und der Kollege ist ein Betrüger."
+  },
+  {
+   "von": 39.82,
+   "bis": 43.16,
+   "skript": "Max' Erspartes ist weg. Ein Codewort beweist nichts.",
+   "gehoert": "Max Erspartes ist weg. Ein Kotwort beweist nichts."
+  },
+  {
+   "von": 43.67,
+   "bis": 53.14,
+   "skript": "Max ist erfunden, die Masche nicht: Am zweiundzwanzigsten Dezember warnte die Polizei Neubrandenburg. Schaden allein dort in einer Woche: sechsstellig.",
+   "gehoert": "Max ist erfunden, die Masche nicht. Am 22. Dezember warnte die Polizei Neubrandenburg. Schaden allein dort in einer Woche, sechstellig."
+  },
+  {
+   "von": 53.58,
+   "bis": 61.34,
+   "skript": "Die echte Polizei holt nie Geld an der Haustür ab. Leg auf und wähl selbst die eins eins null. Und erzähl das deinen Großeltern.",
+   "gehoert": "Die echte Polizei holt nie Geld an der Haustür ab, leg auf und wähl selbst die 110 und erzähl das deinen Großeltern."
+  },
+  {
+   "von": 61.85,
+   "bis": 63.94,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 64.38,
+   "bis": 67.25,
+   "skript": "Kennt deine Oma diese Masche? Ja oder nein?",
+   "gehoert": "Kennt deine Oma diese Masche? Ja oder nein?"
+  }
+ ]
+}
