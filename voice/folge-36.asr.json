@@ -1,0 +1,64 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 3.97,
+   "skript": "Max hat seiner Oma eine Geschenkkarte geschenkt. Beim Einlösen ist kein Cent drauf.",
+   "gehoert": "Max hat seiner Oma eine Geschenkkarte geschenkt. Beim Einlösen ist kein Cent drauf."
+  },
+  {
+   "von": 4.48,
+   "bis": 10.98,
+   "skript": "Gekauft hat er sie im Drogeriemarkt, aus dem Ständer an der Kasse. Er bezahlt, die Kasse scannt den Strichcode. Alles wie immer.",
+   "gehoert": "Gekauft hat er sie im Drogeriemarkt, aus dem Stände an der Kasse. Er bezahlt, die Kasse scant den Strichcode. Alles wie immer."
+  },
+  {
+   "von": 11.26,
+   "bis": 14.76,
+   "skript": "Wo ist der Haken? Der Strichcode gehört nicht zu seiner Karte.",
+   "gehoert": "Wo ist der Haken? Der Strichcode gehört nicht zu seiner Karte."
+  },
+  {
+   "von": 14.96,
+   "bis": 24.45,
+   "skript": "Vorher war ein Betrüger da. Er hat sich zwei Karten besorgt, den Code der einen ausgeschnitten und über die andere geklebt. Dann zurück in den Ständer.",
+   "gehoert": "Vorher war ein Betrüger da. Er hat sich zwei Karten besorgt, den Code der einen ausgeschnitten und über die andere geklebt. Dann zurück in den Ständer."
+  },
+  {
+   "von": 24.69,
+   "bis": 30.84,
+   "skript": "Die Kasse aktiviert so die Karte des Betrügers. Das Guthaben fließt direkt zu ihm, Max' Karte bleibt leer.",
+   "gehoert": "Die Kasse aktiviert so die Karte des Betrügers. Das Scoot haben fließt direkt zu ihm. Max Karte bleibt leer."
+  },
+  {
+   "von": 31.22,
+   "bis": 36.37,
+   "skript": "Max hat bezahlt, Oma hält ein wertloses Stück Pappe. Den Kassenbon? Weggeworfen.",
+   "gehoert": "Max hat bezahlt. Oma hält ein wertloses Stück Pappe, den Kassenbong weggeworfen."
+  },
+  {
+   "von": 36.98,
+   "bis": 46.42,
+   "skript": "Max ist erfunden, die Masche nicht: Am vierzehnten Dezember meldete die Polizei Berlin: Ein Ladendetektiv erwischte einen Mann, der manipulierte Karten in einen Ständer stellte.",
+   "gehoert": "Max ist erfunden. Die Masche nicht. Am 14. Dezember meldete die Polizei Berlin, ein Ladendetektiv erwischte einen Mann, der manipulierte Karten in einen Ständer stellte."
+  },
+  {
+   "von": 46.93,
+   "bis": 58.63,
+   "skript": "Prüf vor dem Kauf Strichcode und Verpackung: Klebereste, Risse, offene Lasche? Dann nicht kaufen, Personal holen. Und heb den Kassenbon auf, bis das Guthaben eingelöst ist.",
+   "gehoert": "Prüf vor dem Kauf Strichcode und Verpackung, Klebereste, Risse, offene Lasche, dann nicht kaufen, Personal holen und heb den Kassenbon auf bis das Guthaben eingelöst ist."
+  },
+  {
+   "von": 58.7,
+   "bis": 60.63,
+   "skript": "Haken-Wert: vier von fünf.",
+   "gehoert": "Hakenwert 4 von 5."
+  },
+  {
+   "von": 61.14,
+   "bis": 64.32,
+   "skript": "Hättest du den überklebten Code bemerkt? Ja oder nein?",
+   "gehoert": "Hättest du den überklebten Code bemerkt? Ja oder nein?"
+  }
+ ]
+}
