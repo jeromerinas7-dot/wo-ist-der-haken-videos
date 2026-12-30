@@ -1,0 +1,18 @@
+{
+ "name": "folge-36",
+ "voice_id": "aTTiK3YzK3dXETpuDE2h",
+ "voice_name": "Ben",
+ "model_id": "eleven_multilingual_v2",
+ "lines": [
+  "Max hat seiner Oma eine Geschenkkarte geschenkt. Beim Einlösen ist kein Cent drauf.",
+  "Gekauft hat er sie im Drogeriemarkt, aus dem Ständer an der Kasse. Er bezahlt, die Kasse scannt den Strichcode. Alles wie immer.",
+  "Wo ist der Haken? Der Strichcode gehört nicht zu seiner Karte.",
+  "Vorher war ein Betrüger da. Er hat sich zwei Karten besorgt, den Code der einen ausgeschnitten und über die andere geklebt. Dann zurück in den Ständer.",
+  "Die Kasse aktiviert so die Karte des Betrügers. Das Guthaben fließt direkt zu ihm, Max' Karte bleibt leer.",
+  "Max hat bezahlt, Oma hält ein wertloses Stück Pappe. Den Kassenbon? Weggeworfen.",
+  "Max ist erfunden, die Masche nicht: Am vierzehnten Dezember meldete die Polizei Berlin: Ein Ladendetektiv erwischte einen Mann, der manipulierte Karten in einen Ständer stellte.",
+  "Prüf vor dem Kauf Strichcode und Verpackung: Klebereste, Risse, offene Lasche? Dann nicht kaufen, Personal holen. Und heb den Kassenbon auf, bis das Guthaben eingelöst ist.",
+  "Haken-Wert: vier von fünf.",
+  "Hättest du den überklebten Code bemerkt? Ja oder nein?"
+ ]
+}
