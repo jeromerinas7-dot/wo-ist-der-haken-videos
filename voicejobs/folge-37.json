@@ -1,0 +1,18 @@
+{
+ "name": "folge-37",
+ "voice_id": "aTTiK3YzK3dXETpuDE2h",
+ "voice_name": "Ben",
+ "model_id": "eleven_multilingual_v2",
+ "lines": [
+  "Max wollte nur eine falsche Rechnung reklamieren. Jetzt ist sein Geld weg.",
+  "Es fing mit einer SMS an, angeblich von seiner Kreditkartenfirma: Rechnung über fast fünfzehntausend Euro. Nicht Sie? Rufen Sie hier an.",
+  "Max ruft sofort an. Ein freundlicher Kundenservice: Kein Problem, wir stornieren das. Nur Ihre Kartendaten, bitte.",
+  "Wo ist der Haken? Die SMS ist gefälscht, die Nummer gehört den Betrügern.",
+  "Max vertraut ihnen: Er installiert ein Programm für Fernzugriff und macht Probe-Überweisungen zum Abgleich.",
+  "Doch die Betrüger überweisen echtes Geld auf ein fremdes Konto. Als das Gespräch endet, ist es weg.",
+  "Max ist erfunden, die Masche nicht: Am dreißigsten Dezember meldete die Polizei in Ludwigshafen so einen Fall: rund dreißigtausend Euro Schaden. In Rostock sogar rund hunderttausend.",
+  "Ruf nie die Nummer aus so einer SMS an. Ruf selbst an: unter der Nummer auf deiner Karte oder aus deiner Banking-App. Und lass niemanden am Telefon an deinen PC.",
+  "Haken-Wert: fünf von fünf.",
+  "Hättest du die Nummer angerufen? Ja oder nein?"
+ ]
+}
