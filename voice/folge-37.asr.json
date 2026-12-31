@@ -1,0 +1,64 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 3.88,
+   "skript": "Max wollte nur eine falsche Rechnung reklamieren. Jetzt ist sein Geld weg.",
+   "gehoert": "Max wollte nur eine falsche Rechnung reklamieren. Jetzt ist sein Geld weg."
+  },
+  {
+   "von": 4.2,
+   "bis": 12.7,
+   "skript": "Es fing mit einer SMS an, angeblich von seiner Kreditkartenfirma: Rechnung über fast fünfzehntausend Euro. Nicht Sie? Rufen Sie hier an.",
+   "gehoert": "Es fing mit einer SMS an, angeblich von seiner Kreditkartenfirma. Rechnung über fast 15.000 Euro. Nicht Sie? Rufen Sie hier an."
+  },
+  {
+   "von": 13.21,
+   "bis": 19.5,
+   "skript": "Max ruft sofort an. Ein freundlicher Kundenservice: Kein Problem, wir stornieren das. Nur Ihre Kartendaten, bitte.",
+   "gehoert": "Max ruft sofort an. Ein freundlicher Kundenservice. Kein Problem. Wir stornieren das. Nur ihre Kartendaten, bitte."
+  },
+  {
+   "von": 19.95,
+   "bis": 23.82,
+   "skript": "Wo ist der Haken? Die SMS ist gefälscht, die Nummer gehört den Betrügern.",
+   "gehoert": "Wo ist der Haken? Die SMS ist gefälscht, die Nummer gehört den Betrügern."
+  },
+  {
+   "von": 24.1,
+   "bis": 30.26,
+   "skript": "Max vertraut ihnen: Er installiert ein Programm für Fernzugriff und macht Probe-Überweisungen zum Abgleich.",
+   "gehoert": "Max vertraut ihn. Er installiert ein Programm für Fernzugriff und macht Probeüberweisungen zum Abgleich."
+  },
+  {
+   "von": 30.64,
+   "bis": 37.66,
+   "skript": "Doch die Betrüger überweisen echtes Geld auf ein fremdes Konto. Als das Gespräch endet, ist es weg.",
+   "gehoert": "Doch die Betrüger überweisen echtes Geld auf ein fremdes Konto. Als das Gespräch endet, ist es weg."
+  },
+  {
+   "von": 38.17,
+   "bis": 50.46,
+   "skript": "Max ist erfunden, die Masche nicht: Am dreißigsten Dezember meldete die Polizei in Ludwigshafen so einen Fall: rund dreißigtausend Euro Schaden. In Rostock sogar rund hunderttausend.",
+   "gehoert": "Max ist erfunden, die Masche nicht. Am 30. Dezember meldete die Polizei in Ludwigshafen so einen Fall. Rund 30.000 Euro Schaden. In Rostock sogar rund 100.000."
+  },
+  {
+   "von": 50.84,
+   "bis": 60.27,
+   "skript": "Ruf nie die Nummer aus so einer SMS an. Ruf selbst an: unter der Nummer auf deiner Karte oder aus deiner Banking-App. Und lass niemanden am Telefon an deinen PC.",
+   "gehoert": "Ruf nie die Nummer aus so einer SMS an, ruf selbst an, unter der Nummer auf deiner Karte oder aus deiner Banking App und lass niemanden am Telefon an deinen PC."
+  },
+  {
+   "von": 60.59,
+   "bis": 62.26,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 62.47,
+   "bis": 65.11,
+   "skript": "Hättest du die Nummer angerufen? Ja oder nein?",
+   "gehoert": "Hättest du die Nummer angerufen? Ja oder nein?"
+  }
+ ]
+}
