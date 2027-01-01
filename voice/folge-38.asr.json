@@ -1,0 +1,64 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 4.62,
+   "skript": "Max wollte nur seine alten Schuhe verkaufen. Jetzt bucht jemand Geld von seinem Konto ab.",
+   "gehoert": "Max wollte nur seine alten Schuhe verkaufen. Jetzt bucht jemand Geld von seinem Konto ab."
+  },
+  {
+   "von": 4.95,
+   "bis": 10.41,
+   "skript": "Er stellt sie online. Sofort schreibt ein Käufer: Ich nehme sie! Ich bezahle über sicher bezahlen.",
+   "gehoert": "Er stellt sie online. Sofort schreibt ein Käufer. Ich nehme sie. Ich bezahle über sicher bezahlen."
+  },
+  {
+   "von": 10.49,
+   "bis": 15.79,
+   "skript": "Dann kommt ein Link: Zahlung eingegangen. Bestätige nur noch dein Konto, damit du das Geld bekommst.",
+   "gehoert": "Dann kommt ein Link. Zahlung eingegangen. Bestätige nur noch dein Konto, damit du das Geld bekommst."
+  },
+  {
+   "von": 16.23,
+   "bis": 22.31,
+   "skript": "Max tippt seine Bankdaten ein, drückt auf Konto freigeben und bestätigt eine Freigabe in seiner Banking-App.",
+   "gehoert": "Max tippt seine Bankdaten ein, drückt auf Konto freigeben und bestätigt eine Freigabe in seiner Banking-App."
+  },
+  {
+   "von": 22.64,
+   "bis": 26.43,
+   "skript": "Wo ist der Haken? Die Seite ist gefälscht, der Käufer ist ein Betrüger.",
+   "gehoert": "Wo ist der Haken? Die Seite ist gefälscht, der Käufer ist ein Betrüger."
+  },
+  {
+   "von": 26.71,
+   "bis": 32.95,
+   "skript": "Mit seinen Daten buchen die Betrüger Geld ab, statt welches zu schicken. Die Schuhe hat Max noch. Sein Geld nicht.",
+   "gehoert": "Mit seinen Daten buchen die Betrüger Geld ab, statt welches zu schicken. Die Schuhe hat Max noch. Sein Geld nicht."
+  },
+  {
+   "von": 33.1,
+   "bis": 46.64,
+   "skript": "Max ist erfunden, die Masche nicht: Die Polizei Westpfalz meldet einen Mann, der Schuhe online anbot. An Heiligabend ergaunerte ein Betrüger so über neunhundert Euro. Mehrere tausend waren schon zur Abbuchung vorgemerkt.",
+   "gehoert": "Max ist erfunden? Die Masche nicht? Die Polizei Westfals meldet einen Mann der Schuhe online an Boot. An Heiligabend ergaunerte ein Betrüger so über 900 Euro. Mehrere Tausend waren schon zur Abbuchung vorgemerkt."
+  },
+  {
+   "von": 47.15,
+   "bis": 57.06,
+   "skript": "Wer dir Geld schickt, braucht kein Banking-Login und keine Freigabe von dir. Verkauf und Zahlung nur direkt im Portal. Keine Links und keine QR-Codes vom Käufer.",
+   "gehoert": "Wer dir Geld schickt, braucht kein Banking-Login und keine Freigabe von dir. Verkauf und Zahlung nur direkt im Portal. Keine Links und keine QR-Codes vom Käufer."
+  },
+  {
+   "von": 57.34,
+   "bis": 59.36,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 59.87,
+   "bis": 62.6,
+   "skript": "Hättest du auf den Link geklickt? Ja oder nein?",
+   "gehoert": "Hättest du auf den Link geklickt? Ja oder nein?"
+  }
+ ]
+}
