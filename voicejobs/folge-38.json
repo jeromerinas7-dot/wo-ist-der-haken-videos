@@ -1,0 +1,18 @@
+{
+ "name": "folge-38",
+ "voice_id": "aTTiK3YzK3dXETpuDE2h",
+ "voice_name": "Ben",
+ "model_id": "eleven_multilingual_v2",
+ "lines": [
+  "Max wollte nur seine alten Schuhe verkaufen. Jetzt bucht jemand Geld von seinem Konto ab.",
+  "Er stellt sie online. Sofort schreibt ein Käufer: Ich nehme sie! Ich bezahle über sicher bezahlen.",
+  "Dann kommt ein Link: Zahlung eingegangen. Bestätige nur noch dein Konto, damit du das Geld bekommst.",
+  "Max tippt seine Bankdaten ein, drückt auf Konto freigeben und bestätigt eine Freigabe in seiner Banking-App.",
+  "Wo ist der Haken? Die Seite ist gefälscht, der Käufer ist ein Betrüger.",
+  "Mit seinen Daten buchen die Betrüger Geld ab, statt welches zu schicken. Die Schuhe hat Max noch. Sein Geld nicht.",
+  "Max ist erfunden, die Masche nicht: Die Polizei Westpfalz meldet einen Mann, der Schuhe online anbot. An Heiligabend ergaunerte ein Betrüger so über neunhundert Euro. Mehrere tausend waren schon zur Abbuchung vorgemerkt.",
+  "Wer dir Geld schickt, braucht kein Banking-Login und keine Freigabe von dir. Verkauf und Zahlung nur direkt im Portal. Keine Links und keine QR-Codes vom Käufer.",
+  "Haken-Wert: fünf von fünf.",
+  "Hättest du auf den Link geklickt? Ja oder nein?"
+ ]
+}
