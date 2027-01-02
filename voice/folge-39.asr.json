@@ -1,0 +1,70 @@
+{
+ "zeilen": [
+  {
+   "von": 0.0,
+   "bis": 6.08,
+   "skript": "Max hat gerade seine Bankkarte an der Haustür abgegeben. Samt Geheimzahl. An einen Boten seiner Bank, glaubt er.",
+   "gehoert": "Max hat gerade seine Bankkarte an der Haustür abgegeben. Samt Geheimzahl. An einen Boden seiner Bank glaubt er."
+  },
+  {
+   "von": 6.36,
+   "bis": 10.29,
+   "skript": "Angefangen hat es mit einem Anruf. Die Nummer sieht aus wie die seiner Bank.",
+   "gehoert": "Angefangen hat es mit einem Anruf. Die Nummer sieht aus wie die seiner Bank."
+  },
+  {
+   "von": 10.61,
+   "bis": 16.86,
+   "skript": "Der Mann sagt: Auf Ihrem Konto gibt es unberechtigte Buchungen. Ihre Karte ist nicht mehr sicher.",
+   "gehoert": "Der Mann sagt, auf ihrem Konto gibt es unberechtigte Buchungen, ihre Karte ist nicht mehr sicher."
+  },
+  {
+   "von": 17.03,
+   "bis": 21.05,
+   "skript": "Ein Kollege holt sie gleich bei Ihnen ab. Und die Geheimzahl brauchen wir auch.",
+   "gehoert": "Ein Kollege holt sie gleich bei Ihnen ab und die Geheimzahl brauchen wir auch."
+  },
+  {
+   "von": 21.37,
+   "bis": 28.46,
+   "skript": "Eine halbe Stunde später klingelt ein Fremder. Max gibt ihm die Karte. Die Pin hat er am Telefon schon verraten.",
+   "gehoert": "Eine halbe Stunde später klingelt ein Fremder. Max gibt ihm die Karte. Die PIN hat er am Telefon schon verraten."
+  },
+  {
+   "von": 28.61,
+   "bis": 33.87,
+   "skript": "Wo ist der Haken? Am Telefon war nie die Bank. Und der Bote arbeitet für die Betrüger.",
+   "gehoert": "Wo ist der Haken? Am Telefon war nie die Bank und der Boote arbeitet für die Betrüger."
+  },
+  {
+   "von": 34.15,
+   "bis": 40.16,
+   "skript": "Mit Karte und Pin heben sie am Automaten ab, so viel es geht. Max merkt es erst am nächsten Tag.",
+   "gehoert": "Mit Karte und Pin heben Sie am Automaten ab, so viel es geht. Max merkt es erst am nächsten Tag."
+  },
+  {
+   "von": 40.48,
+   "bis": 50.05,
+   "skript": "Max ist erfunden, die Masche nicht: Im Vogelsbergkreis haben Betrüger so kurz vor Weihnachten neunzehntausend Euro erbeutet. Bei drei Senioren, in wenigen Tagen.",
+   "gehoert": "Max ist erfunden, die Masche nicht. Im Vogelsbergkreis haben Betrüger so kurz vor Weihnachten 19.000 Euro erbeutet. Bei drei Senioren in wenigen Tagen."
+  },
+  {
+   "von": 50.43,
+   "bis": 59.99,
+   "skript": "Keine Bank holt deine Karte an der Tür ab. Und keine fragt nach deiner Pin. Leg auf und ruf deine Bank selbst an. Und sag das deinen Großeltern.",
+   "gehoert": "Keine Bank holt deine Karte an der Tür ab und keine fragt nach deiner Pin. Leg auf und ruf deine Bank selbst an. Und sagt das deinen Großeltern"
+  },
+  {
+   "von": 60.23,
+   "bis": 62.18,
+   "skript": "Haken-Wert: fünf von fünf.",
+   "gehoert": "Hakenwert 5 von 5."
+  },
+  {
+   "von": 62.57,
+   "bis": 65.3,
+   "skript": "Hättest du die Karte rausgegeben? Ja oder nein?",
+   "gehoert": "Hättest du die Karte rausgegeben, ja oder nein?"
+  }
+ ]
+}
